@@ -10,7 +10,7 @@
     * [[Valid|Response_Valid]]
 
 * **Notification**
-    * [[Check|Notification_Check]]
+    * [[Valid|Notification_Valid]]
 
 * **API**
     * **Sale**
