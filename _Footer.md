@@ -1,0 +1,1 @@
+**Please feel free to [contact 2Checkout directly](https://www.2checkout.com/contact/) for assistance with your integration.**
