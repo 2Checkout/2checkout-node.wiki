@@ -2,7 +2,7 @@
 
 * **Checkout**
     * [[Form|Checkout_Form]]
-    * [[Redirect|Checkout_Redirect]]
+    * [[Direct|Checkout_Direct]]
     * [[Link|Checkout_Link]]
     * [[Authorize|Checkout_Authorize]]
 
