@@ -2,38 +2,31 @@
 
 ##Methods
 
-##check
+##valid
 
 Use to validate the MD5 hash.
 
 ####Arguments
 
-* _array_ __Parameters__
- * An array of the returned parameters.
-* _string_ __secret word__
- * Secret Word used to validate MD5 hash _(Set on Site Management page)_
+* Object of passback parameters
+* Sale Total
 
 ####Returns
 
-Returns the result of the hash check.
+Returns true or false
 
 ####Example Usage:
 
-```php
-$params = array();
-foreach ($_REQUEST as $k => $v) {
-    $params[$k] = $v;
+```js
+var tco = new Twocheckout({
+    sellerId: "1817037",
+    secretWord: "tango"
+});
+
+if (tco.response.valid(request.body), 0.01) {
+    response.send("Valid");
+} else {
+    response.send("Invalid");
 }
-
-$passback = Twocheckout_Return::check($params, "tango");
 ```
 
-####Example Response:
-
-```php
-Array
-(
-    [response_code] => Success
-    [response_message] => Hash Matched
-)
-```
