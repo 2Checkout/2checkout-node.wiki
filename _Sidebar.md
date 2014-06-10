@@ -6,8 +6,8 @@
     * [[Link|Checkout_Link]]
     * [[Authorize|Checkout_Authorize]]
 
-* **Return**
-    * [[Check|Return_Check]]
+* **Response**
+    * [[Valid|Response_Valid]]
 
 * **Notification**
     * [[Check|Notification_Check]]
