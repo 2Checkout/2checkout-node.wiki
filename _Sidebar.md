@@ -1,11 +1,10 @@
 **[[Introduction|Home]]**
 
-* **Charge**
-    * [[Form|Charge_Form]]
-    * [[Redirect|Charge_Redirect]]
-    * [[Direct|Charge_Direct]]
-    * [[Link|Charge_Link]]
-    * [[Authorize|Charge_Authorize]]
+* **Checkout**
+    * [[Form|Checkout_Form]]
+    * [[Redirect|Checkout_Redirect]]
+    * [[Link|Checkout_Link]]
+    * [[Authorize|Checkout_Authorize]]
 
 * **Return**
     * [[Check|Return_Check]]
