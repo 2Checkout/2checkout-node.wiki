@@ -16,7 +16,6 @@
     * **Sale**
         * [[Refund|Sale_Refund]]
         * [[Stop Recurring|Sale_Stop]]
-        * [[Active Recurring|Sale_Active]]
         * [[Retrieve|Sale_Retrieve]]
         * [[Comment|Sale_Comment]]
         * [[Ship|Sale_Ship]]
