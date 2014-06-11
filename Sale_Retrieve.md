@@ -8,7 +8,7 @@ Use to retrieve a sale object.
 
 ####Arguments
 
-* _object_ - Object containing lineitem parameters.  _Parameters_ -> [**APi Detail Sale**](https://www.2checkout.com/documentation/api/sales/detail-sale/)
+* _object_ - Object containing sale parameters.  _Parameters_ -> [**APi Detail Sale**](https://www.2checkout.com/documentation/api/sales/detail-sale/)
 * _callback_ - Function to be called on success/error
 
 ####Returns
