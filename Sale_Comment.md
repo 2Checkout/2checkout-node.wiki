@@ -29,11 +29,12 @@ tco.sales.comment(args, function (error, data) {
     } else {
         console.log(data.response_code);
     }
-});```
+});
+```
 
 ####Example Response:
 
-```php
+```js
 {
     "response_code": "OK",
     "response_message": "Created comment successfully."
