@@ -8,7 +8,7 @@ Use to mark a sale as shipped. (This will settle an auth-only sale)
 
 ####Arguments
 
-* _object_ - Object containing lineitem parameters.  _Parameters_ -> [**API Mark Shipped**](https://www.2checkout.com/documentation/api/sales/mark-shipped/)
+* _object_ - Object containing sale parameters.  _Parameters_ -> [**API Mark Shipped**](https://www.2checkout.com/documentation/api/sales/mark-shipped/)
 * _callback_ - Function to be called on success/error
 
 ####Returns
