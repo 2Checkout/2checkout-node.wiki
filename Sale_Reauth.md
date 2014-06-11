@@ -8,7 +8,7 @@ Use to reauthorize a sale.
 
 ####Arguments
 
-* _object_ - Object containing lineitem parameters.  _Parameters_ -> [**API Reauth**](https://www.2checkout.com/documentation/api/sales/reauth/)
+* _object_ - Object containing Reauth parameters.  _Parameters_ -> [**API Reauth**](https://www.2checkout.com/documentation/api/sales/reauth/)
 * _callback_ - Function to be called on success/error
 
 ####Returns
