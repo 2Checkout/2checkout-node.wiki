@@ -13,7 +13,7 @@ Use to create an option.
 
 ####Returns
 
-Returns an Array or JSON depending on your format specification.
+Response Object
 
 ####Example Usage:
 
