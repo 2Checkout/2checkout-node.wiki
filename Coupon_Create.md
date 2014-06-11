@@ -13,7 +13,7 @@ Use to create a coupon.
 
 ####Returns
 
-Returns an Array or JSON object depending on your specification.
+Response Object
 
 ####Example Usage:
 
