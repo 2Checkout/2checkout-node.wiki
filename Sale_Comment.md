@@ -8,7 +8,7 @@ Use to add a comment to a sale.
 
 ####Arguments
 
-* _object_ - Object containing lineitem parameters.  _Parameters_ -> [**API Create Comment**](https://www.2checkout.com/documentation/api/sales/create-comment/)
+* _object_ - Object containing sale parameters.  _Parameters_ -> [**API Create Comment**](https://www.2checkout.com/documentation/api/sales/create-comment/)
 * _callback_ - Function to be called on success/error
 
 ####Returns
