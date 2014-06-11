@@ -39,8 +39,10 @@
         * [[Update|Coupon_Update]]
         * [[Delete|Coupon_Delete]]
 
-    * **Company**
-        * [[Retrieve|Company_Retrieve]]
+    * **Account**
+        * [[Company|Account_Company]]
+        * [[Contact|Account_Contact]]
 
-    * **Contact**
-        * [[Retrieve|Contact_Retrieve]]
+    * **Payments**
+        * [[Pending|Payments_Pending]]
+        * [[List|Payments_List]]
