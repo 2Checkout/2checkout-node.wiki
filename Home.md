@@ -34,6 +34,24 @@ Example Payment API Usage
 *Example Request:*
 
 ```js
+// Setup the authorization object
+var params = {
+    "merchantOrderId": "123",
+    "token": "MWQyYTI0ZmUtNjhiOS00NTIxLTgwY2MtODc3MWRlNmZjY2Jh",
+    "currency": "USD",
+    "total": "10.00",
+    "billingAddr": {
+        "name": "Testing Tester",
+        "addrLine1": "123 Test St",
+        "city": "Columbus",
+        "state": "Ohio",
+        "zipCode": "43123",
+        "country": "USA",
+        "email": "example@2co.com",
+        "phoneNumber": "5555555555"
+    }
+};
+
 // Make the call using the authorization object and your callback function
 tco.checkout.authorize(params, function (error, data) {
     if (error) {
