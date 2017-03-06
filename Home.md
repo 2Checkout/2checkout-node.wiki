@@ -34,41 +34,14 @@ Example Payment API Usage
 *Example Request:*
 
 ```js
-Twocheckout::privateKey('BE632CB0-BB29-11E3-AFB6-D99C28100996');
-Twocheckout::sellerId('901248204');
-
-try {
-    $charge = Twocheckout_Charge::auth(array(
-        "sellerId" => "901248204",
-        "merchantOrderId" => "123",
-        "token" => 'MjFiYzIzYjAtYjE4YS00ZmI0LTg4YzYtNDIzMTBlMjc0MDlk',
-        "currency" => 'USD',
-        "total" => '10.00',
-        "billingAddr" => array(
-            "name" => 'Testing Tester',
-            "addrLine1" => '123 Test St',
-            "city" => 'Columbus',
-            "state" => 'OH',
-            "zipCode" => '43123',
-            "country" => 'USA',
-            "email" => 'testingtester@2co.com',
-            "phoneNumber" => '555-555-5555'
-        ),
-        "shippingAddr" => array(
-            "name" => 'Testing Tester',
-            "addrLine1" => '123 Test St',
-            "city" => 'Columbus',
-            "state" => 'OH',
-            "zipCode" => '43123',
-            "country" => 'USA',
-            "email" => 'testingtester@2co.com',
-            "phoneNumber" => '555-555-5555'
-        )
-    ));
-    echo $charge['response']['responseCode'];
-} catch (Twocheckout_Error $e) {
-    echo $e->getMessage();
-}
+// Make the call using the authorization object and your callback function
+tco.checkout.authorize(params, function (error, data) {
+    if (error) {
+        console.log(error.message);
+    } else {
+        console.log(JSON.stringify(data));
+    }
+});
 ```
 
 Example Admin API Usage
